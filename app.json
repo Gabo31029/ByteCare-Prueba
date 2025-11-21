@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "RIMAC Vida Continua",
+    "slug": "rimac-vida-continua",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0066CC"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rimac.vidacontinua"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0066CC"
+      },
+      "package": "com.rimac.vidacontinua",
+      "permissions": [
+        "NOTIFICATIONS",
+        "LOCATION"
+      ]
+    },
+    "web": {
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#0066CC"
+        }
+      ],
+      "expo-secure-store",
+      "expo-font"
+    ]
+  }
+}

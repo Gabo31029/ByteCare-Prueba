@@ -1,0 +1,12 @@
+# Assets Directory
+
+Este directorio contiene los assets de la aplicación:
+- icon.png - Icono de la app
+- splash.png - Pantalla de inicio
+- adaptive-icon.png - Icono adaptativo para Android
+- favicon.png - Favicon para web
+- notification-icon.png - Icono para notificaciones
+
+Para el MVP del hackathon, estos archivos pueden ser placeholders.
+En producción, deben ser diseñados profesionalmente siguiendo las guías de diseño de Rimac.
+
